@@ -1,5 +1,6 @@
-#include<stdio.h>
-void main()
-{
+include<stdio.h>
+int main();
+
 	printf("hello this is mergin");
-}
+	int a = 6
+	int b = 7
